@@ -2416,27 +2416,14 @@ function AboutPage() {
     </InnerPage>
   );
 }
-  const legacyPortfolioProjects: SiteContent[] = [
-  {
-    title: "Username Pro",
-    slug: "username-pro",
-    description: "A smart username generator tool to find unique and available usernames for social media and online platforms.",
-    category: "Web Tool / SEO",
-    externalUrl: "https://usernamepro.onrender.com/",
-    content: "",
-    html: "",
-    image: "",
-    keywords: "",
-    schema: "",
-    date: "Dec 2026",
-    time: "Project",
-    color: "mint",
-  },
-  { title: "Click to Chat Pro", slug: "click-to-chat-pro", description: "A WhatsApp click-to-chat tool to start conversations instantly without saving contacts, built for speed and ease of use.", category: "Web Tool", externalUrl: "https://click-to-chat-pro.vercel.app/", content: "", html: "", image: "", keywords: "", schema: "", date: "Dec 2026", time: "Project", color: "sun" },
-  { title: "Learn Bijoy 52", slug: "learn-bijoy-52", description: "A free, ad-free Bijoy Bayanno Bangla and English typing tutor with offline app support, speed tests and OTG keyboard checker.", category: "Education / SEO", externalUrl: "https://learnbijoy52.vercel.app/", content: "", html: "", image: "", keywords: "", schema: "", date: "Dec 2026", time: "Project", color: "sky" },
-  { title: "Orvizo TV", slug: "orvizo-tv", description: "An online TV streaming experience with a clean interface, designed for fast loading and smooth viewing on any device.", category: "Web Design", externalUrl: "https://orvizo-tv.onrender.com/", content: "", html: "", image: "", keywords: "", schema: "", date: "Dec 2026", time: "Project", color: "mint" },
-  { title: "SK Khorrum Project Hub", slug: "sk-khorrum-project-hub", description: "A central hub showcasing all digital projects by SK Khorrum in one place, built for discoverability and trust.", category: "Portfolio / SEO", externalUrl: "https://skkhorrumproject.vercel.app/", content: "", html: "", image: "", keywords: "", schema: "", date: "Dec 2026", time: "Project", color: "sun" },
+const legacyPortfolioProjects: SiteContent[] = [
+  { title: "Username Pro", slug: "username-pro", description: "Check username availability across 100+ social media platforms in parallel, with AI suggestions, bulk search and category filters.", category: "Web Tool / SEO", externalUrl: "https://usernamepro.onrender.com/", content: "", html: "", image: "", keywords: "username checker, username availability, social media username", schema: "", date: "Dec 2026", time: "Project", color: "mint" },
+  { title: "Click to Chat Pro", slug: "click-to-chat-pro", description: "A direct WhatsApp marketing and template engine to start chats without saving contacts and reuse custom message templates for faster outreach.", category: "Web Tool / Marketing", externalUrl: "https://click-to-chat-pro.vercel.app/", content: "", html: "", image: "", keywords: "WhatsApp click to chat, WhatsApp marketing, message templates", schema: "", date: "Dec 2026", time: "Project", color: "sun" },
+  { title: "Learn Bijoy 52", slug: "learn-bijoy-52", description: "A free, offline-ready Bijoy Bayanno Bangla and English typing tutor with government job typing tests and English touch typing modules.", category: "Education / SEO", externalUrl: "https://learnbijoy52.vercel.app/", content: "", html: "", image: "", keywords: "Bijoy Bayanno typing, Bangla typing test, English typing tutor", schema: "", date: "Dec 2026", time: "Project", color: "sky" },
+  { title: "Orvizo TV", slug: "orvizo-tv", description: "A premium live TV streaming PWA with 150+ channels across news, sports, movies, kids and entertainment, watchable on any device.", category: "Entertainment / PWA", externalUrl: "https://orvizo-tv.onrender.com/", content: "", html: "", image: "", keywords: "live TV streaming, Bangla TV channels, Orvizo TV", schema: "", date: "Dec 2026", time: "Project", color: "mint" },
+  { title: "SK Khorrum Project Hub", slug: "sk-khorrum-project-hub", description: "The Team DRT premium tools hub — a curated collection of secure apps, entertainment and tools by SK Khorrum.", category: "Portfolio / Tools", externalUrl: "https://skkhorrumproject.vercel.app/", content: "", html: "", image: "", keywords: "SK Khorrum projects, Team DRT tools, premium web tools", schema: "", date: "Dec 2026", time: "Project", color: "sun" },
 ];
+
 
 
 const portfolioProjects = [
