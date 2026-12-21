@@ -1334,24 +1334,23 @@ function HomePage() {
             </div>
             <div className="project-grid">
               {[
-                "SK Khorrum CEO",
-                "SK Khorrum Info",
-                "Life Line",
-                "DRT",
-                "Wood Communication",
-                "Cinevista BD",
-              ].map((p, i) => (
-                <a
-                  href={
-                    [
-                      "https://khorrum.pro.bd/",
-                      "https://sk-khorruminfo.vercel.app/",
-                      "https://sk-khorrum-life-line.vercel.app/",
-                      "https://drt.vercel.app/",
-                      "https://woodcommunication.vercel.app/",
-                      "https://cinevista-bd.vercel.app/",
-                    ][i]
-                  }
+  "Username Pro",
+  "Click to Chat Pro",
+  "Learn Bijoy 52",
+  "Orvizo TV",
+  "SK Khorrum Project Hub",
+].map((p, i) => (
+  <a
+    href={
+      [
+        "https://usernamepro.onrender.com/",
+        "https://click-to-chat-pro.vercel.app/",
+        "https://learnbijoy52.vercel.app/",
+        "https://orvizo-tv.onrender.com/",
+        "https://skkhorrumproject.vercel.app/",
+      ][i]
+    }
+
                   target="_blank"
                   rel="noreferrer"
                   className={`project project-${i + 1}`}
