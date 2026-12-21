@@ -2416,29 +2416,28 @@ function AboutPage() {
     </InnerPage>
   );
 }
-
-const legacyPortfolioProjects: SiteContent[] = [
+  const legacyPortfolioProjects: SiteContent[] = [
   {
-    title: "SK Khorrum CEO",
-    slug: "sk-khorrum-ceo",
-    description: "A personal brand website designed to make SEO expertise clear and discoverable.",
-    category: "SEO / Digital Marketing",
-    externalUrl: "https://khorrum.pro.bd/",
+    title: "Username Pro",
+    slug: "username-pro",
+    description: "A smart username generator tool to find unique and available usernames for social media and online platforms.",
+    category: "Web Tool / SEO",
+    externalUrl: "https://usernamepro.onrender.com/",
     content: "",
     html: "",
     image: "",
     keywords: "",
     schema: "",
-    date: "Aug 2026",
+    date: "Dec 2026",
     time: "Project",
     color: "mint",
   },
-  { title: "SK Khorrum Info", slug: "sk-khorrum-info", description: "A clear personal brand experience built around discoverability and trust.", category: "SEO / Digital Marketing", externalUrl: "https://sk-khorruminfo.vercel.app/", content: "", html: "", image: "", keywords: "", schema: "", date: "Aug 2026", time: "Project", color: "sun" },
-  { title: "Life Line", slug: "life-line", description: "A responsive digital experience with a strong foundation for useful content.", category: "SEO / Digital Marketing", externalUrl: "https://sk-khorrum-life-line.vercel.app/", content: "", html: "", image: "", keywords: "", schema: "", date: "Aug 2026", time: "Project", color: "sky" },
-  { title: "DRT", slug: "drt", description: "A responsive web experience shaped for clarity, performance, and action.", category: "Web Design", externalUrl: "https://drt.vercel.app/", content: "", html: "", image: "", keywords: "", schema: "", date: "Aug 2026", time: "Project", color: "mint" },
-  { title: "Wood Communication", slug: "wood-communication", description: "A focused web experience connecting clear messaging with responsive design.", category: "Web Design", externalUrl: "https://woodcommunication.vercel.app/", content: "", html: "", image: "", keywords: "", schema: "", date: "Aug 2026", time: "Project", color: "sun" },
-  { title: "Cinevista BD", slug: "cinevista-bd", description: "A responsive website concept designed to make the next step easy to find.", category: "Web Design", externalUrl: "https://cinevista-bd.vercel.app/", content: "", html: "", image: "", keywords: "", schema: "", date: "Aug 2026", time: "Project", color: "sky" },
+  { title: "Click to Chat Pro", slug: "click-to-chat-pro", description: "A WhatsApp click-to-chat tool to start conversations instantly without saving contacts, built for speed and ease of use.", category: "Web Tool", externalUrl: "https://click-to-chat-pro.vercel.app/", content: "", html: "", image: "", keywords: "", schema: "", date: "Dec 2026", time: "Project", color: "sun" },
+  { title: "Learn Bijoy 52", slug: "learn-bijoy-52", description: "A free, ad-free Bijoy Bayanno Bangla and English typing tutor with offline app support, speed tests and OTG keyboard checker.", category: "Education / SEO", externalUrl: "https://learnbijoy52.vercel.app/", content: "", html: "", image: "", keywords: "", schema: "", date: "Dec 2026", time: "Project", color: "sky" },
+  { title: "Orvizo TV", slug: "orvizo-tv", description: "An online TV streaming experience with a clean interface, designed for fast loading and smooth viewing on any device.", category: "Web Design", externalUrl: "https://orvizo-tv.onrender.com/", content: "", html: "", image: "", keywords: "", schema: "", date: "Dec 2026", time: "Project", color: "mint" },
+  { title: "SK Khorrum Project Hub", slug: "sk-khorrum-project-hub", description: "A central hub showcasing all digital projects by SK Khorrum in one place, built for discoverability and trust.", category: "Portfolio / SEO", externalUrl: "https://skkhorrumproject.vercel.app/", content: "", html: "", image: "", keywords: "", schema: "", date: "Dec 2026", time: "Project", color: "sun" },
 ];
+
 
 const portfolioProjects = [
   ...projects,
